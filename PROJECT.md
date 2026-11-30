@@ -103,9 +103,9 @@ school procedures. Do not enter real student information.
 
 ## Video
 
-**Pending user recording.** Replace this sentence with the public/shared video
-URL after recording the running application. Use a 2–3 minute recording to fit
-both video-duration instructions in the assignment. Check reviewer access.
+EPAM email: ferizad_kanafina@epam.com
+Git repository: https://github.com/ferizadkanafina-boop/teacher-handbook-rag
+Demonstration video: https://drive.google.com/file/d/1BQ__er1xDU9zhy11QfxlzZCqX3PTjbFf/view?usp=sharing
 
 ## References
 
