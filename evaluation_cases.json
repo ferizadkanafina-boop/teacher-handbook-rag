@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What should a 40-minute lesson plan contain?",
+    "expected_source": "PLAN-01"
+  },
+  {
+    "question": "How do I help four quiet students discuss an article?",
+    "expected_source": "QUIET-04"
+  },
+  {
+    "question": "How do students disclose using AI in an assignment?",
+    "expected_source": "AI-05"
+  },
+  {
+    "question": "Can I upload a student register to a public repository?",
+    "expected_source": "DATA-06"
+  },
+  {
+    "question": "Who receives a safeguarding concern?",
+    "expected_source": "SAFE-07"
+  },
+  {
+    "question": "How do I calculate current stock from opening stock and transactions?",
+    "expected_source": "EXCEL-08"
+  },
+  {
+    "question": "What should be written under screenshots?",
+    "expected_source": "EVIDENCE-09"
+  },
+  {
+    "question": "What can I teach without computers?",
+    "expected_source": "OFFLINE-10"
+  },
+  {
+    "question": "How do learners check the reliability of an article?",
+    "expected_source": "SOURCES-11"
+  },
+  {
+    "question": "When is the fictional term project due?",
+    "expected_source": "PROJECT-12"
+  }
+]

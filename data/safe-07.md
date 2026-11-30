@@ -1,0 +1,5 @@
+# Reporting a safeguarding concern
+
+Fictional Riverside Demo School handbook. Document SAFE-07.
+
+This is a fictional demonstration procedure for Riverside Demo School, not a substitute for a real school safeguarding policy. If a student shares a safeguarding concern, listen calmly and do not promise secrecy. Do not conduct an investigation or ask leading questions. Record the student own words, the date and time, and the facts observed. Report the concern to the designated safeguarding lead, Mira Demo, immediately through the approved secure reporting channel. Mira Demo is an invented contact with no real contact details. If the designated lead is unavailable, report to the headteacher as the escalation contact. If there is an immediate threat to safety, follow the real local emergency procedure without waiting for a routine meeting. Share information only with authorised safeguarding staff. The knowledge base deliberately does not contain emergency numbers, real staff details, or legal advice.

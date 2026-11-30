@@ -1,0 +1,5 @@
+# Planning a 40-minute lesson
+
+Fictional Riverside Demo School handbook. Document PLAN-01.
+
+Each lesson period at Riverside Demo School lasts 40 minutes. Plan one learning objective written in language students understand and show what successful work looks like. A suggested sequence is a five-minute retrieval starter, an eight-minute explanation with one worked example, twenty minutes of guided and independent practice, five minutes of feedback, and a two-minute exit ticket. This is a flexible planning guide, not a compulsory timetable. For an 80-minute block, plan two connected periods and include a short change of activity. Record the objective, success criteria, prerequisite knowledge, resources, activity sequence, support options, and evidence of learning. Choose evidence that directly checks the objective. Avoid adding extra activities simply to fill time. If an exit ticket shows a widespread misunderstanding, begin the next lesson with another example and check again before moving on.

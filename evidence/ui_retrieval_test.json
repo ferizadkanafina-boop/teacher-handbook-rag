@@ -1,0 +1,13 @@
+{
+  "ui": "Streamlit AppTest",
+  "action": "Question -> real local embedding -> persistent Qdrant retrieval -> displayed passages",
+  "question": "How do I calculate current stock from opening stock and transactions?",
+  "sources": [
+    "EXCEL-08",
+    "EXCEL-08",
+    "OFFLINE-10",
+    "EVIDENCE-09"
+  ],
+  "passed": true,
+  "live_llm_tested": false
+}

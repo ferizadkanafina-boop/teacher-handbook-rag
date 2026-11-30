@@ -1,0 +1,5 @@
+# Discussion routines for quiet groups
+
+Fictional Riverside Demo School handbook. Document QUIET-04.
+
+For a quiet group at Riverside Demo School, begin with two minutes of individual writing before inviting discussion. Use think-pair-share so every student rehearses an idea with a partner. Provide sentence starters such as My evidence is and An alternative explanation is. Ask students to refer to the text rather than compete to speak first. With four students, rotate the roles of discussion chair, evidence finder, questioner, and summariser. The chair invites contributions; the evidence finder identifies a specific passage; the questioner asks for clarification; the summariser records points of agreement and disagreement. Rotate roles after each round. Give at least five seconds of thinking time after a substantial question. Accept a written contribution before an oral response when a learner needs it. Finish with an individual reflection so the teacher can distinguish participation from understanding.

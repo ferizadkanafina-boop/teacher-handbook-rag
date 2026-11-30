@@ -1,0 +1,5 @@
+# Student data and privacy
+
+Fictional Riverside Demo School handbook. Document DATA-06.
+
+Riverside Demo School uses fictional identifiers in technology demonstrations and teacher training. Remove names, email addresses, identity numbers, health information, and other identifying details from screenshots before sharing. A classroom example should use invented records rather than a copied live register. Store actual student records only in approved school systems and restrict access to people with an educational need. Do not upload personal student information to a public repository or a consumer AI tool. If an accidental disclosure occurs, stop further sharing and notify the school data protection lead promptly under the incident procedure. Do not attempt to hide the incident by deleting all evidence; follow the lead instructions about containment and reporting. Retain only the information necessary for the stated purpose and apply the approved retention schedule. This demonstration handbook does not specify legal retention periods.

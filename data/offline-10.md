@@ -1,0 +1,5 @@
+# Teaching practical concepts without computers
+
+Fictional Riverside Demo School handbook. Document OFFLINE-10.
+
+When computers are unavailable at Riverside Demo School, preserve the learning objective using a paper simulation. For inventory spreadsheets, provide a printed table with opening stock, incoming stock, outgoing stock, and reorder levels. Students calculate current stock manually, write the formula they would enter, and trace which cell references change when a formula is copied down. Pair students as operator and checker. Include one deliberately incorrect formula so they can identify the cause, correct it, and justify the correction. Collect an individual exit ticket to distinguish each student understanding from pair work. Explain that a paper simulation develops planning and reasoning but does not demonstrate actual spreadsheet operation. Schedule a later computer session if the assessment requires evidence of creating or testing a working digital product. Do not award practical software proficiency from paper answers alone.

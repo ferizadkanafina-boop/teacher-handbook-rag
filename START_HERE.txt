@@ -1,0 +1,21 @@
+TEACHER HANDBOOK RAG — START HERE
+
+1. Extract this ZIP to a normal folder.
+2. Install Python 3.12 if necessary.
+3. Double-click start_windows.bat. Keep its window open.
+4. In the app, click Build / rebuild document index. Wait for success.
+5. Ask a question and click Search documents to test retrieval.
+6. Obtain your full DIAL chat-completions API URL and API key from course Resources or the mentor.
+7. Enter them privately in the app sidebar. Click Test LLM connection.
+8. Ask a question and click Search and generate answer. Check citations against the displayed sources.
+9. Read README.md for the remaining Git, video, and course-submission steps.
+
+Not yet finished: a real LLM API connection, your video, remote Git upload, and final submission.
+Do not submit the placeholder text file as-is.
+
+If you only have access to DIAL chat, ask the mentor:
+For the Module 3 RAG practical task, please provide the authorised DIAL API key,
+full chat-completions endpoint including model deployment, and any API-version
+parameter. I can access the course but am not sure whether API access is enabled.
+
+The project and all source documents are in English. School policies are fictional.

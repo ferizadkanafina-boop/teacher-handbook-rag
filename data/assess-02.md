@@ -1,0 +1,5 @@
+# Formative assessment and feedback
+
+Fictional Riverside Demo School handbook. Document ASSESS-02.
+
+Formative assessment is used during learning to decide the next teaching step. At Riverside Demo School, teachers can use mini-whiteboards, hinge questions, short explanations, and exit tickets. Every student should respond so that confident volunteers do not hide others who need help. A hinge question should reveal a specific misconception and be quick to check. If more than one third of the class gives an incorrect answer, pause and reteach before independent practice. Feedback should identify two strengths supported by evidence and one next action the student can complete. Avoid praise without evidence and avoid listing every error. Give learners time to act on the next action during the lesson or at the start of the next one. Keep formative feedback separate from final grades where possible. An exit ticket is useful only if the teacher reviews the responses and changes instruction where necessary.

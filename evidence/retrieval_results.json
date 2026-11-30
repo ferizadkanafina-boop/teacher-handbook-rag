@@ -1,0 +1,132 @@
+{
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "dimension": 384,
+  "database": "Qdrant local",
+  "dataset_sha256": "b20e36ac831adbabd47142a6d83f77fa8f373d8f31b7460bd757df941c8e8401",
+  "indexed_chunks": 24,
+  "hit_at_1": 0.9,
+  "hit_at_4": 1.0,
+  "cases": [
+    {
+      "question": "What should a 40-minute lesson plan contain?",
+      "expected_source": "PLAN-01",
+      "retrieved_sources": [
+        "PLAN-01",
+        "INCLUDE-03",
+        "QUIET-04",
+        "ASSESS-02"
+      ],
+      "hit_at_1": true,
+      "hit_at_4": true
+    },
+    {
+      "question": "How do I help four quiet students discuss an article?",
+      "expected_source": "QUIET-04",
+      "retrieved_sources": [
+        "QUIET-04",
+        "QUIET-04",
+        "INCLUDE-03",
+        "SOURCES-11"
+      ],
+      "hit_at_1": true,
+      "hit_at_4": true
+    },
+    {
+      "question": "How do students disclose using AI in an assignment?",
+      "expected_source": "AI-05",
+      "retrieved_sources": [
+        "AI-05",
+        "AI-05",
+        "DATA-06",
+        "OFFLINE-10"
+      ],
+      "hit_at_1": true,
+      "hit_at_4": true
+    },
+    {
+      "question": "Can I upload a student register to a public repository?",
+      "expected_source": "DATA-06",
+      "retrieved_sources": [
+        "PROJECT-12",
+        "DATA-06",
+        "SAFE-07",
+        "AI-05"
+      ],
+      "hit_at_1": false,
+      "hit_at_4": true
+    },
+    {
+      "question": "Who receives a safeguarding concern?",
+      "expected_source": "SAFE-07",
+      "retrieved_sources": [
+        "SAFE-07",
+        "SAFE-07",
+        "DATA-06",
+        "INCLUDE-03"
+      ],
+      "hit_at_1": true,
+      "hit_at_4": true
+    },
+    {
+      "question": "How do I calculate current stock from opening stock and transactions?",
+      "expected_source": "EXCEL-08",
+      "retrieved_sources": [
+        "EXCEL-08",
+        "EXCEL-08",
+        "OFFLINE-10",
+        "EVIDENCE-09"
+      ],
+      "hit_at_1": true,
+      "hit_at_4": true
+    },
+    {
+      "question": "What should be written under screenshots?",
+      "expected_source": "EVIDENCE-09",
+      "retrieved_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09",
+        "SOURCES-11",
+        "DATA-06"
+      ],
+      "hit_at_1": true,
+      "hit_at_4": true
+    },
+    {
+      "question": "What can I teach without computers?",
+      "expected_source": "OFFLINE-10",
+      "retrieved_sources": [
+        "OFFLINE-10",
+        "AI-05",
+        "OFFLINE-10",
+        "AI-05"
+      ],
+      "hit_at_1": true,
+      "hit_at_4": true
+    },
+    {
+      "question": "How do learners check the reliability of an article?",
+      "expected_source": "SOURCES-11",
+      "retrieved_sources": [
+        "SOURCES-11",
+        "SOURCES-11",
+        "PROJECT-12",
+        "AI-05"
+      ],
+      "hit_at_1": true,
+      "hit_at_4": true
+    },
+    {
+      "question": "When is the fictional term project due?",
+      "expected_source": "PROJECT-12",
+      "retrieved_sources": [
+        "PROJECT-12",
+        "AI-05",
+        "SAFE-07",
+        "PLAN-01"
+      ],
+      "hit_at_1": true,
+      "hit_at_4": true
+    }
+  ],
+  "limitation": "Retrieval evaluation only; no live LLM calls in this report."
+}

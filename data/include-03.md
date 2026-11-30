@@ -1,0 +1,5 @@
+# Supporting varied learning needs
+
+Fictional Riverside Demo School handbook. Document INCLUDE-03.
+
+Teachers at Riverside Demo School should maintain an ambitious shared learning objective while offering different ways to access it. Provide short instructions, a visual model, and a checklist. Offer a partially completed example, additional thinking time, or vocabulary support where needed. Students who finish early should explain, justify, or transfer the idea rather than repeat more of the same questions. Ask students privately which support helps them and review whether it improves independence. Do not diagnose a learning difficulty from a single lesson. Follow a documented individual support plan when one exists and consult the learning support coordinator if current adjustments are insufficient. Grouping should be flexible and reviewed regularly; avoid permanent labels such as low ability. Assessment evidence can include spoken explanations or annotated screenshots when these still assess the intended objective.
