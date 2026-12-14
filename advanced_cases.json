@@ -1,0 +1,362 @@
+[
+  {
+    "id": "PLAN-01-Q1",
+    "question": "What needs to be recorded in a lesson plan?",
+    "relevant_sources": [
+      "PLAN-01"
+    ],
+    "split": "development",
+    "condition": "direct",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "PLAN-01-Q2",
+    "question": "What belongs in a plan for one forty-minute period?",
+    "relevant_sources": [
+      "PLAN-01"
+    ],
+    "split": "evaluation",
+    "condition": "paraphrase",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "PLAN-01-Q3",
+    "question": "For tomorrow class I need the required planning fields, not a discussion activity.",
+    "relevant_sources": [
+      "PLAN-01"
+    ],
+    "split": "evaluation",
+    "condition": "detailed",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "ASSESS-02-Q1",
+    "question": "What should formative feedback contain?",
+    "relevant_sources": [
+      "ASSESS-02"
+    ],
+    "split": "development",
+    "condition": "direct",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "ASSESS-02-Q2",
+    "question": "When should a teacher pause and reteach after a hinge question?",
+    "relevant_sources": [
+      "ASSESS-02"
+    ],
+    "split": "evaluation",
+    "condition": "paraphrase",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "ASSESS-02-Q3",
+    "question": "Please explain the two strengths and one next action feedback routine.",
+    "relevant_sources": [
+      "ASSESS-02"
+    ],
+    "split": "evaluation",
+    "condition": "detailed",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "INCLUDE-03-Q1",
+    "question": "How can I support varied learning needs?",
+    "relevant_sources": [
+      "INCLUDE-03"
+    ],
+    "split": "development",
+    "condition": "direct",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "INCLUDE-03-Q2",
+    "question": "What help can learners get while keeping the same ambitious objective?",
+    "relevant_sources": [
+      "INCLUDE-03"
+    ],
+    "split": "evaluation",
+    "condition": "paraphrase",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "INCLUDE-03-Q3",
+    "question": "A learner is struggling with instructions; which scaffolds and learning-support steps are recommended?",
+    "relevant_sources": [
+      "INCLUDE-03"
+    ],
+    "split": "evaluation",
+    "condition": "detailed",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "QUIET-04-Q1",
+    "question": "What roles help a group of four discuss?",
+    "relevant_sources": [
+      "QUIET-04"
+    ],
+    "split": "development",
+    "condition": "direct",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "QUIET-04-Q2",
+    "question": "How do I encourage pupils who do not volunteer to speak?",
+    "relevant_sources": [
+      "QUIET-04"
+    ],
+    "split": "evaluation",
+    "condition": "paraphrase",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "QUIET-04-Q3",
+    "question": "Four quiet learners: chair, questioner, evidence finder, summariser\u2014how do we use these roles?",
+    "relevant_sources": [
+      "QUIET-04"
+    ],
+    "split": "evaluation",
+    "condition": "detailed",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "AI-05-Q1",
+    "question": "What AI use is permitted?",
+    "relevant_sources": [
+      "AI-05"
+    ],
+    "split": "development",
+    "condition": "direct",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "AI-05-Q2",
+    "question": "What details belong in a disclosure of AI assistance?",
+    "relevant_sources": [
+      "AI-05"
+    ],
+    "split": "evaluation",
+    "condition": "paraphrase",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "AI-05-Q3",
+    "question": "Can a student use AI during supervised assessment, and can detector scores prove misconduct?",
+    "relevant_sources": [
+      "AI-05"
+    ],
+    "split": "evaluation",
+    "condition": "detailed",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "DATA-06-Q1",
+    "question": "What information must be removed from shared screenshots?",
+    "relevant_sources": [
+      "DATA-06"
+    ],
+    "split": "development",
+    "condition": "direct",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "DATA-06-Q2",
+    "question": "Is publishing a classroom register in a public code repository permitted?",
+    "relevant_sources": [
+      "DATA-06"
+    ],
+    "split": "evaluation",
+    "condition": "paraphrase",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "DATA-06-Q3",
+    "question": "There was an accidental disclosure of student records. What should the teacher do next?",
+    "relevant_sources": [
+      "DATA-06"
+    ],
+    "split": "evaluation",
+    "condition": "detailed",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "SAFE-07-Q1",
+    "question": "Who receives safeguarding reports?",
+    "relevant_sources": [
+      "SAFE-07"
+    ],
+    "split": "development",
+    "condition": "direct",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "SAFE-07-Q2",
+    "question": "A child shares a safety concern: what do I record and whom do I tell?",
+    "relevant_sources": [
+      "SAFE-07"
+    ],
+    "split": "evaluation",
+    "condition": "paraphrase",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "SAFE-07-Q3",
+    "question": "If the designated safeguarding lead cannot be reached, who is the escalation contact?",
+    "relevant_sources": [
+      "SAFE-07"
+    ],
+    "split": "evaluation",
+    "condition": "detailed",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "EXCEL-08-Q1",
+    "question": "How is current stock calculated?",
+    "relevant_sources": [
+      "EXCEL-08"
+    ],
+    "split": "development",
+    "condition": "direct",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "EXCEL-08-Q2",
+    "question": "Opening stock 20, incoming 5, outgoing 8: what is left and when should a reorder be flagged?",
+    "relevant_sources": [
+      "EXCEL-08"
+    ],
+    "split": "evaluation",
+    "condition": "paraphrase",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "EXCEL-08-Q3",
+    "question": "Give the spreadsheet formula for current stock using D2, E2 and F2, plus the threshold condition.",
+    "relevant_sources": [
+      "EXCEL-08"
+    ],
+    "split": "evaluation",
+    "condition": "detailed",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "EVIDENCE-09-Q1",
+    "question": "What should accompany a practical screenshot?",
+    "relevant_sources": [
+      "EVIDENCE-09"
+    ],
+    "split": "development",
+    "condition": "direct",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "EVIDENCE-09-Q2",
+    "question": "Which three explanations must go underneath each screenshot of my work?",
+    "relevant_sources": [
+      "EVIDENCE-09"
+    ],
+    "split": "evaluation",
+    "condition": "paraphrase",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "EVIDENCE-09-Q3",
+    "question": "My screenshot only shows a final number. What else makes it useful evidence of a spreadsheet formula?",
+    "relevant_sources": [
+      "EVIDENCE-09"
+    ],
+    "split": "evaluation",
+    "condition": "detailed",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "OFFLINE-10-Q1",
+    "question": "What can we do when computers are unavailable?",
+    "relevant_sources": [
+      "OFFLINE-10"
+    ],
+    "split": "development",
+    "condition": "direct",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "OFFLINE-10-Q2",
+    "question": "How can pupils practise spreadsheet reasoning using only printed paper?",
+    "relevant_sources": [
+      "OFFLINE-10"
+    ],
+    "split": "evaluation",
+    "condition": "paraphrase",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "OFFLINE-10-Q3",
+    "question": "Can manual inventory calculations on paper demonstrate actual software operation?",
+    "relevant_sources": [
+      "OFFLINE-10"
+    ],
+    "split": "evaluation",
+    "condition": "detailed",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "SOURCES-11-Q1",
+    "question": "How should students evaluate an article?",
+    "relevant_sources": [
+      "SOURCES-11"
+    ],
+    "split": "development",
+    "condition": "direct",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "SOURCES-11-Q2",
+    "question": "What should I record and verify before relying on a digital-society news article?",
+    "relevant_sources": [
+      "SOURCES-11"
+    ],
+    "split": "evaluation",
+    "condition": "paraphrase",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "SOURCES-11-Q3",
+    "question": "Is a recent date and polished website enough to trust a claim? Explain the evidence checks.",
+    "relevant_sources": [
+      "SOURCES-11"
+    ],
+    "split": "evaluation",
+    "condition": "detailed",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "PROJECT-12-Q1",
+    "question": "What is the fictional project deadline?",
+    "relevant_sources": [
+      "PROJECT-12"
+    ],
+    "split": "development",
+    "condition": "direct",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "PROJECT-12-Q2",
+    "question": "What are the plan, prototype, and final-product checkpoints and how do extensions work?",
+    "relevant_sources": [
+      "PROJECT-12"
+    ],
+    "split": "evaluation",
+    "condition": "paraphrase",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  },
+  {
+    "id": "PROJECT-12-Q3",
+    "question": "I need the submission time on 7 December 2026 and the procedure for requesting more time.",
+    "relevant_sources": [
+      "PROJECT-12"
+    ],
+    "split": "evaluation",
+    "condition": "detailed",
+    "annotation": "Author-assigned source relevance; exactly one source topic per question."
+  }
+]

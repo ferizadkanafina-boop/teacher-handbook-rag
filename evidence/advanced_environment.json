@@ -1,0 +1,11 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "packages": {
+    "qdrant-client": "1.20.0",
+    "fastembed": "0.9.1",
+    "onnxruntime": "1.32.0",
+    "streamlit": "1.67.0"
+  },
+  "checks": "13 pytest checks passed; Streamlit AppTest renders all three tabs without exceptions; real-model 36-query comparison run three times per mode. No live LLM call."
+}

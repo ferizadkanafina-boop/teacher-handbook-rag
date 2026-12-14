@@ -1,3 +1,7 @@
+# Module 4: Advanced RAG
+
+Start with [ADVANCED_START_HERE.md](ADVANCED_START_HERE.md). The design and measured comparison are in [ADVANCED_REPORT.md](ADVANCED_REPORT.md). Run `evaluate_windows.bat` to reproduce the benchmark.
+
 # Teacher Handbook RAG Assistant
 
 A Python application that answers questions using twelve annotated,

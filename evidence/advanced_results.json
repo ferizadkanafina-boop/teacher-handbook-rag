@@ -1,0 +1,4906 @@
+{
+  "created_utc": "2026-12-14T13:58:22.844737+00:00",
+  "baseline_commit": "36191b0b8f2ca925c4fbef4c609910f1e15c6b4c",
+  "corpus_hash": "b20e36ac831adbabd47142a6d83f77fa8f373d8f31b7460bd757df941c8e8401",
+  "cases_sha256": "28500d39f5abc1f6c3ebf9ecc5a3e61fec5451869b095b320f3100631b47003e",
+  "index_chunks": 24,
+  "reranker": "Xenova/ms-marco-MiniLM-L-6-v2",
+  "repeats": 3,
+  "summary": {
+    "development": {
+      "baseline": {
+        "precision": 0.4583333333333333,
+        "coverage": 1,
+        "chunks": 4,
+        "words": 345.0833333333333,
+        "latency_ms": 15.661413891292694
+      },
+      "improved": {
+        "precision": 1.0,
+        "coverage": 1,
+        "chunks": 2,
+        "words": 172.66666666666666,
+        "latency_ms": 542.4301861332626
+      }
+    },
+    "evaluation": {
+      "baseline": {
+        "precision": 0.4479166666666667,
+        "coverage": 0.9583333333333334,
+        "chunks": 4,
+        "words": 351.4166666666667,
+        "latency_ms": 19.94489720285249
+      },
+      "improved": {
+        "precision": 0.9583333333333334,
+        "coverage": 0.9583333333333334,
+        "chunks": 2,
+        "words": 172.95833333333334,
+        "latency_ms": 583.1511499871137
+      }
+    }
+  },
+  "relative_precision_improvement_percent": 113.953488372093,
+  "query_bootstrap_95_percent": [
+    95.34883720930232,
+    142.10526315789477
+  ],
+  "source_grouped_bootstrap_95_percent": [
+    91.30434782608694,
+    152.63157894736844
+  ],
+  "rows": [
+    {
+      "id": "PLAN-01-Q1",
+      "question": "What needs to be recorded in a lesson plan?",
+      "relevant_sources": [
+        "PLAN-01"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.25,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 351,
+      "latency_ms": 22.30549999512732,
+      "returned_sources": [
+        "PLAN-01",
+        "INCLUDE-03",
+        "INCLUDE-03",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "PLAN-01-Q1",
+      "question": "What needs to be recorded in a lesson plan?",
+      "relevant_sources": [
+        "PLAN-01"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 171,
+      "latency_ms": 708.6213000584394,
+      "returned_sources": [
+        "PLAN-01",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "PLAN-01-Q2",
+      "question": "What belongs in a plan for one forty-minute period?",
+      "relevant_sources": [
+        "PLAN-01"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 171,
+      "latency_ms": 743.6864001210779,
+      "returned_sources": [
+        "PLAN-01",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "PLAN-01-Q2",
+      "question": "What belongs in a plan for one forty-minute period?",
+      "relevant_sources": [
+        "PLAN-01"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.25,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 414,
+      "latency_ms": 15.788299962878227,
+      "returned_sources": [
+        "PLAN-01",
+        "PROJECT-12",
+        "INCLUDE-03",
+        "QUIET-04"
+      ]
+    },
+    {
+      "id": "PLAN-01-Q3",
+      "question": "For tomorrow class I need the required planning fields, not a discussion activity.",
+      "relevant_sources": [
+        "PLAN-01"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.0,
+      "coverage": 0,
+      "chunks": 4,
+      "words": 350,
+      "latency_ms": 16.384700080379844,
+      "returned_sources": [
+        "OFFLINE-10",
+        "OFFLINE-10",
+        "QUIET-04",
+        "SAFE-07"
+      ]
+    },
+    {
+      "id": "PLAN-01-Q3",
+      "question": "For tomorrow class I need the required planning fields, not a discussion activity.",
+      "relevant_sources": [
+        "PLAN-01"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 171,
+      "latency_ms": 486.22639989480376,
+      "returned_sources": [
+        "PLAN-01",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "ASSESS-02-Q1",
+      "question": "What should formative feedback contain?",
+      "relevant_sources": [
+        "ASSESS-02"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 181,
+      "latency_ms": 499.1287998855114,
+      "returned_sources": [
+        "ASSESS-02",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "ASSESS-02-Q1",
+      "question": "What should formative feedback contain?",
+      "relevant_sources": [
+        "ASSESS-02"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 351,
+      "latency_ms": 14.274300076067448,
+      "returned_sources": [
+        "ASSESS-02",
+        "ASSESS-02",
+        "INCLUDE-03",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "ASSESS-02-Q2",
+      "question": "When should a teacher pause and reteach after a hinge question?",
+      "relevant_sources": [
+        "ASSESS-02"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 355,
+      "latency_ms": 19.79460008442402,
+      "returned_sources": [
+        "QUIET-04",
+        "ASSESS-02",
+        "ASSESS-02",
+        "QUIET-04"
+      ]
+    },
+    {
+      "id": "ASSESS-02-Q2",
+      "question": "When should a teacher pause and reteach after a hinge question?",
+      "relevant_sources": [
+        "ASSESS-02"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 181,
+      "latency_ms": 480.2343000192195,
+      "returned_sources": [
+        "ASSESS-02",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "ASSESS-02-Q3",
+      "question": "Please explain the two strengths and one next action feedback routine.",
+      "relevant_sources": [
+        "ASSESS-02"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 181,
+      "latency_ms": 520.439499989152,
+      "returned_sources": [
+        "ASSESS-02",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "ASSESS-02-Q3",
+      "question": "Please explain the two strengths and one next action feedback routine.",
+      "relevant_sources": [
+        "ASSESS-02"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 421,
+      "latency_ms": 15.371200162917376,
+      "returned_sources": [
+        "ASSESS-02",
+        "ASSESS-02",
+        "PLAN-01",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "INCLUDE-03-Q1",
+      "question": "How can I support varied learning needs?",
+      "relevant_sources": [
+        "INCLUDE-03"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 275,
+      "latency_ms": 14.706599991768599,
+      "returned_sources": [
+        "INCLUDE-03",
+        "INCLUDE-03",
+        "PLAN-01",
+        "QUIET-04"
+      ]
+    },
+    {
+      "id": "INCLUDE-03-Q1",
+      "question": "How can I support varied learning needs?",
+      "relevant_sources": [
+        "INCLUDE-03"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 170,
+      "latency_ms": 501.1501000262797,
+      "returned_sources": [
+        "INCLUDE-03",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "INCLUDE-03-Q2",
+      "question": "What help can learners get while keeping the same ambitious objective?",
+      "relevant_sources": [
+        "INCLUDE-03"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 170,
+      "latency_ms": 475.7179000880569,
+      "returned_sources": [
+        "INCLUDE-03",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "INCLUDE-03-Q2",
+      "question": "What help can learners get while keeping the same ambitious objective?",
+      "relevant_sources": [
+        "INCLUDE-03"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 282,
+      "latency_ms": 13.1694998126477,
+      "returned_sources": [
+        "INCLUDE-03",
+        "PLAN-01",
+        "INCLUDE-03",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "INCLUDE-03-Q3",
+      "question": "A learner is struggling with instructions; which scaffolds and learning-support steps are recommended?",
+      "relevant_sources": [
+        "INCLUDE-03"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 341,
+      "latency_ms": 19.16719996370375,
+      "returned_sources": [
+        "INCLUDE-03",
+        "INCLUDE-03",
+        "PLAN-01",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "INCLUDE-03-Q3",
+      "question": "A learner is struggling with instructions; which scaffolds and learning-support steps are recommended?",
+      "relevant_sources": [
+        "INCLUDE-03"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 170,
+      "latency_ms": 517.7594998385757,
+      "returned_sources": [
+        "INCLUDE-03",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "QUIET-04-Q1",
+      "question": "What roles help a group of four discuss?",
+      "relevant_sources": [
+        "QUIET-04"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 538.7433001305908,
+      "returned_sources": [
+        "QUIET-04",
+        "QUIET-04"
+      ]
+    },
+    {
+      "id": "QUIET-04-Q1",
+      "question": "What roles help a group of four discuss?",
+      "relevant_sources": [
+        "QUIET-04"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 344,
+      "latency_ms": 14.447699999436736,
+      "returned_sources": [
+        "QUIET-04",
+        "QUIET-04",
+        "INCLUDE-03",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "QUIET-04-Q2",
+      "question": "How do I encourage pupils who do not volunteer to speak?",
+      "relevant_sources": [
+        "QUIET-04"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.25,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 421,
+      "latency_ms": 13.788399985060096,
+      "returned_sources": [
+        "QUIET-04",
+        "SAFE-07",
+        "ASSESS-02",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "QUIET-04-Q2",
+      "question": "How do I encourage pupils who do not volunteer to speak?",
+      "relevant_sources": [
+        "QUIET-04"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 0.0,
+      "coverage": 0,
+      "chunks": 2,
+      "words": 181,
+      "latency_ms": 449.7321001254022,
+      "returned_sources": [
+        "ASSESS-02",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "QUIET-04-Q3",
+      "question": "Four quiet learners: chair, questioner, evidence finder, summariser\u2014how do we use these roles?",
+      "relevant_sources": [
+        "QUIET-04"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 536.3642999436706,
+      "returned_sources": [
+        "QUIET-04",
+        "QUIET-04"
+      ]
+    },
+    {
+      "id": "QUIET-04-Q3",
+      "question": "Four quiet learners: chair, questioner, evidence finder, summariser\u2014how do we use these roles?",
+      "relevant_sources": [
+        "QUIET-04"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 275,
+      "latency_ms": 19.340099999681115,
+      "returned_sources": [
+        "QUIET-04",
+        "QUIET-04",
+        "INCLUDE-03",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "AI-05-Q1",
+      "question": "What AI use is permitted?",
+      "relevant_sources": [
+        "AI-05"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 342,
+      "latency_ms": 13.953899964690208,
+      "returned_sources": [
+        "AI-05",
+        "AI-05",
+        "OFFLINE-10",
+        "OFFLINE-10"
+      ]
+    },
+    {
+      "id": "AI-05-Q1",
+      "question": "What AI use is permitted?",
+      "relevant_sources": [
+        "AI-05"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 168,
+      "latency_ms": 438.08960006572306,
+      "returned_sources": [
+        "AI-05",
+        "AI-05"
+      ]
+    },
+    {
+      "id": "AI-05-Q2",
+      "question": "What details belong in a disclosure of AI assistance?",
+      "relevant_sources": [
+        "AI-05"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 168,
+      "latency_ms": 486.6783998440951,
+      "returned_sources": [
+        "AI-05",
+        "AI-05"
+      ]
+    },
+    {
+      "id": "AI-05-Q2",
+      "question": "What details belong in a disclosure of AI assistance?",
+      "relevant_sources": [
+        "AI-05"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 338,
+      "latency_ms": 14.364299830049276,
+      "returned_sources": [
+        "AI-05",
+        "AI-05",
+        "DATA-06",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "AI-05-Q3",
+      "question": "Can a student use AI during supervised assessment, and can detector scores prove misconduct?",
+      "relevant_sources": [
+        "AI-05"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 338,
+      "latency_ms": 21.333799930289388,
+      "returned_sources": [
+        "AI-05",
+        "AI-05",
+        "INCLUDE-03",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "AI-05-Q3",
+      "question": "Can a student use AI during supervised assessment, and can detector scores prove misconduct?",
+      "relevant_sources": [
+        "AI-05"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 168,
+      "latency_ms": 447.7617999073118,
+      "returned_sources": [
+        "AI-05",
+        "AI-05"
+      ]
+    },
+    {
+      "id": "DATA-06-Q1",
+      "question": "What information must be removed from shared screenshots?",
+      "relevant_sources": [
+        "DATA-06"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 430.6719000451267,
+      "returned_sources": [
+        "DATA-06",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "DATA-06-Q1",
+      "question": "What information must be removed from shared screenshots?",
+      "relevant_sources": [
+        "DATA-06"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 347,
+      "latency_ms": 13.089400017634034,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09",
+        "DATA-06",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "DATA-06-Q2",
+      "question": "Is publishing a classroom register in a public code repository permitted?",
+      "relevant_sources": [
+        "DATA-06"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.25,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 341,
+      "latency_ms": 13.493499951437116,
+      "returned_sources": [
+        "AI-05",
+        "PROJECT-12",
+        "DATA-06",
+        "AI-05"
+      ]
+    },
+    {
+      "id": "DATA-06-Q2",
+      "question": "Is publishing a classroom register in a public code repository permitted?",
+      "relevant_sources": [
+        "DATA-06"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 513.148199999705,
+      "returned_sources": [
+        "DATA-06",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "DATA-06-Q3",
+      "question": "There was an accidental disclosure of student records. What should the teacher do next?",
+      "relevant_sources": [
+        "DATA-06"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 428.28989983536303,
+      "returned_sources": [
+        "DATA-06",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "DATA-06-Q3",
+      "question": "There was an accidental disclosure of student records. What should the teacher do next?",
+      "relevant_sources": [
+        "DATA-06"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 275,
+      "latency_ms": 19.51709995046258,
+      "returned_sources": [
+        "DATA-06",
+        "DATA-06",
+        "PROJECT-12",
+        "AI-05"
+      ]
+    },
+    {
+      "id": "SAFE-07-Q1",
+      "question": "Who receives safeguarding reports?",
+      "relevant_sources": [
+        "SAFE-07"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 280,
+      "latency_ms": 10.813900036737323,
+      "returned_sources": [
+        "SAFE-07",
+        "SAFE-07",
+        "DATA-06",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "SAFE-07-Q1",
+      "question": "Who receives safeguarding reports?",
+      "relevant_sources": [
+        "SAFE-07"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 176,
+      "latency_ms": 478.1289999373257,
+      "returned_sources": [
+        "SAFE-07",
+        "SAFE-07"
+      ]
+    },
+    {
+      "id": "SAFE-07-Q2",
+      "question": "A child shares a safety concern: what do I record and whom do I tell?",
+      "relevant_sources": [
+        "SAFE-07"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 176,
+      "latency_ms": 465.4906999785453,
+      "returned_sources": [
+        "SAFE-07",
+        "SAFE-07"
+      ]
+    },
+    {
+      "id": "SAFE-07-Q2",
+      "question": "A child shares a safety concern: what do I record and whom do I tell?",
+      "relevant_sources": [
+        "SAFE-07"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 350,
+      "latency_ms": 14.702199958264828,
+      "returned_sources": [
+        "SAFE-07",
+        "SAFE-07",
+        "DATA-06",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "SAFE-07-Q3",
+      "question": "If the designated safeguarding lead cannot be reached, who is the escalation contact?",
+      "relevant_sources": [
+        "SAFE-07"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 280,
+      "latency_ms": 18.199800048023462,
+      "returned_sources": [
+        "SAFE-07",
+        "SAFE-07",
+        "DATA-06",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "SAFE-07-Q3",
+      "question": "If the designated safeguarding lead cannot be reached, who is the escalation contact?",
+      "relevant_sources": [
+        "SAFE-07"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 176,
+      "latency_ms": 529.8564000986516,
+      "returned_sources": [
+        "SAFE-07",
+        "SAFE-07"
+      ]
+    },
+    {
+      "id": "EXCEL-08-Q1",
+      "question": "How is current stock calculated?",
+      "relevant_sources": [
+        "EXCEL-08"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 172,
+      "latency_ms": 497.92789993807673,
+      "returned_sources": [
+        "EXCEL-08",
+        "EXCEL-08"
+      ]
+    },
+    {
+      "id": "EXCEL-08-Q1",
+      "question": "How is current stock calculated?",
+      "relevant_sources": [
+        "EXCEL-08"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 338,
+      "latency_ms": 10.122200008481741,
+      "returned_sources": [
+        "EXCEL-08",
+        "EXCEL-08",
+        "OFFLINE-10",
+        "SOURCES-11"
+      ]
+    },
+    {
+      "id": "EXCEL-08-Q2",
+      "question": "Opening stock 20, incoming 5, outgoing 8: what is left and when should a reorder be flagged?",
+      "relevant_sources": [
+        "EXCEL-08"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 353,
+      "latency_ms": 21.649600006639957,
+      "returned_sources": [
+        "EXCEL-08",
+        "EXCEL-08",
+        "OFFLINE-10",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "EXCEL-08-Q2",
+      "question": "Opening stock 20, incoming 5, outgoing 8: what is left and when should a reorder be flagged?",
+      "relevant_sources": [
+        "EXCEL-08"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 172,
+      "latency_ms": 614.399499958381,
+      "returned_sources": [
+        "EXCEL-08",
+        "EXCEL-08"
+      ]
+    },
+    {
+      "id": "EXCEL-08-Q3",
+      "question": "Give the spreadsheet formula for current stock using D2, E2 and F2, plus the threshold condition.",
+      "relevant_sources": [
+        "EXCEL-08"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 172,
+      "latency_ms": 566.7077000252903,
+      "returned_sources": [
+        "EXCEL-08",
+        "EXCEL-08"
+      ]
+    },
+    {
+      "id": "EXCEL-08-Q3",
+      "question": "Give the spreadsheet formula for current stock using D2, E2 and F2, plus the threshold condition.",
+      "relevant_sources": [
+        "EXCEL-08"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 412,
+      "latency_ms": 20.300399977713823,
+      "returned_sources": [
+        "EXCEL-08",
+        "EXCEL-08",
+        "OFFLINE-10",
+        "EVIDENCE-09"
+      ]
+    },
+    {
+      "id": "EVIDENCE-09-Q1",
+      "question": "What should accompany a practical screenshot?",
+      "relevant_sources": [
+        "EVIDENCE-09"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 343,
+      "latency_ms": 11.306500062346458,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09",
+        "SOURCES-11",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "EVIDENCE-09-Q1",
+      "question": "What should accompany a practical screenshot?",
+      "relevant_sources": [
+        "EVIDENCE-09"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 173,
+      "latency_ms": 475.5547000095248,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09"
+      ]
+    },
+    {
+      "id": "EVIDENCE-09-Q2",
+      "question": "Which three explanations must go underneath each screenshot of my work?",
+      "relevant_sources": [
+        "EVIDENCE-09"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 173,
+      "latency_ms": 429.07419987022877,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09"
+      ]
+    },
+    {
+      "id": "EVIDENCE-09-Q2",
+      "question": "Which three explanations must go underneath each screenshot of my work?",
+      "relevant_sources": [
+        "EVIDENCE-09"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 344,
+      "latency_ms": 18.443099921569228,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09",
+        "PLAN-01",
+        "SOURCES-11"
+      ]
+    },
+    {
+      "id": "EVIDENCE-09-Q3",
+      "question": "My screenshot only shows a final number. What else makes it useful evidence of a spreadsheet formula?",
+      "relevant_sources": [
+        "EVIDENCE-09"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 413,
+      "latency_ms": 20.98689996637404,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09",
+        "EXCEL-08",
+        "OFFLINE-10"
+      ]
+    },
+    {
+      "id": "EVIDENCE-09-Q3",
+      "question": "My screenshot only shows a final number. What else makes it useful evidence of a spreadsheet formula?",
+      "relevant_sources": [
+        "EVIDENCE-09"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 173,
+      "latency_ms": 644.1919000353664,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09"
+      ]
+    },
+    {
+      "id": "OFFLINE-10-Q1",
+      "question": "What can we do when computers are unavailable?",
+      "relevant_sources": [
+        "OFFLINE-10"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 419.7180001065135,
+      "returned_sources": [
+        "OFFLINE-10",
+        "OFFLINE-10"
+      ]
+    },
+    {
+      "id": "OFFLINE-10-Q1",
+      "question": "What can we do when computers are unavailable?",
+      "relevant_sources": [
+        "OFFLINE-10"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 284,
+      "latency_ms": 16.118699917569757,
+      "returned_sources": [
+        "OFFLINE-10",
+        "SAFE-07",
+        "OFFLINE-10",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "OFFLINE-10-Q2",
+      "question": "How can pupils practise spreadsheet reasoning using only printed paper?",
+      "relevant_sources": [
+        "OFFLINE-10"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 414,
+      "latency_ms": 16.25319989398122,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "OFFLINE-10",
+        "OFFLINE-10",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "OFFLINE-10-Q2",
+      "question": "How can pupils practise spreadsheet reasoning using only printed paper?",
+      "relevant_sources": [
+        "OFFLINE-10"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 570.5538999754936,
+      "returned_sources": [
+        "OFFLINE-10",
+        "OFFLINE-10"
+      ]
+    },
+    {
+      "id": "OFFLINE-10-Q3",
+      "question": "Can manual inventory calculations on paper demonstrate actual software operation?",
+      "relevant_sources": [
+        "OFFLINE-10"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 519.0204998943955,
+      "returned_sources": [
+        "OFFLINE-10",
+        "OFFLINE-10"
+      ]
+    },
+    {
+      "id": "OFFLINE-10-Q3",
+      "question": "Can manual inventory calculations on paper demonstrate actual software operation?",
+      "relevant_sources": [
+        "OFFLINE-10"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 414,
+      "latency_ms": 13.631300069391727,
+      "returned_sources": [
+        "OFFLINE-10",
+        "OFFLINE-10",
+        "EXCEL-08",
+        "EVIDENCE-09"
+      ]
+    },
+    {
+      "id": "SOURCES-11-Q1",
+      "question": "How should students evaluate an article?",
+      "relevant_sources": [
+        "SOURCES-11"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 406,
+      "latency_ms": 11.546399910002947,
+      "returned_sources": [
+        "SOURCES-11",
+        "SOURCES-11",
+        "ASSESS-02",
+        "AI-05"
+      ]
+    },
+    {
+      "id": "SOURCES-11-Q1",
+      "question": "How should students evaluate an article?",
+      "relevant_sources": [
+        "SOURCES-11"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 166,
+      "latency_ms": 465.2158000972122,
+      "returned_sources": [
+        "SOURCES-11",
+        "SOURCES-11"
+      ]
+    },
+    {
+      "id": "SOURCES-11-Q2",
+      "question": "What should I record and verify before relying on a digital-society news article?",
+      "relevant_sources": [
+        "SOURCES-11"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 166,
+      "latency_ms": 470.08909983560443,
+      "returned_sources": [
+        "SOURCES-11",
+        "SOURCES-11"
+      ]
+    },
+    {
+      "id": "SOURCES-11-Q2",
+      "question": "What should I record and verify before relying on a digital-society news article?",
+      "relevant_sources": [
+        "SOURCES-11"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 339,
+      "latency_ms": 15.366799896582961,
+      "returned_sources": [
+        "SOURCES-11",
+        "SOURCES-11",
+        "PROJECT-12",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "SOURCES-11-Q3",
+      "question": "Is a recent date and polished website enough to trust a claim? Explain the evidence checks.",
+      "relevant_sources": [
+        "SOURCES-11"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 339,
+      "latency_ms": 17.653500195592642,
+      "returned_sources": [
+        "SOURCES-11",
+        "SOURCES-11",
+        "PROJECT-12",
+        "EVIDENCE-09"
+      ]
+    },
+    {
+      "id": "SOURCES-11-Q3",
+      "question": "Is a recent date and polished website enough to trust a claim? Explain the evidence checks.",
+      "relevant_sources": [
+        "SOURCES-11"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 166,
+      "latency_ms": 534.0507000219077,
+      "returned_sources": [
+        "SOURCES-11",
+        "SOURCES-11"
+      ]
+    },
+    {
+      "id": "PROJECT-12-Q1",
+      "question": "What is the fictional project deadline?",
+      "relevant_sources": [
+        "PROJECT-12"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 173,
+      "latency_ms": 462.6939999870956,
+      "returned_sources": [
+        "PROJECT-12",
+        "PROJECT-12"
+      ]
+    },
+    {
+      "id": "PROJECT-12-Q1",
+      "question": "What is the fictional project deadline?",
+      "relevant_sources": [
+        "PROJECT-12"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.25,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 480,
+      "latency_ms": 11.906600091606379,
+      "returned_sources": [
+        "PROJECT-12",
+        "SAFE-07",
+        "AI-05",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "PROJECT-12-Q2",
+      "question": "What are the plan, prototype, and final-product checkpoints and how do extensions work?",
+      "relevant_sources": [
+        "PROJECT-12"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 278,
+      "latency_ms": 21.686699939891696,
+      "returned_sources": [
+        "PROJECT-12",
+        "PROJECT-12",
+        "OFFLINE-10",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "PROJECT-12-Q2",
+      "question": "What are the plan, prototype, and final-product checkpoints and how do extensions work?",
+      "relevant_sources": [
+        "PROJECT-12"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 173,
+      "latency_ms": 478.8706998806447,
+      "returned_sources": [
+        "PROJECT-12",
+        "PROJECT-12"
+      ]
+    },
+    {
+      "id": "PROJECT-12-Q3",
+      "question": "I need the submission time on 7 December 2026 and the procedure for requesting more time.",
+      "relevant_sources": [
+        "PROJECT-12"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 1,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 173,
+      "latency_ms": 623.4130000229925,
+      "returned_sources": [
+        "PROJECT-12",
+        "PROJECT-12"
+      ]
+    },
+    {
+      "id": "PROJECT-12-Q3",
+      "question": "I need the submission time on 7 December 2026 and the procedure for requesting more time.",
+      "relevant_sources": [
+        "PROJECT-12"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 1,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 347,
+      "latency_ms": 21.807799814268947,
+      "returned_sources": [
+        "PROJECT-12",
+        "PROJECT-12",
+        "PLAN-01",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "PLAN-01-Q1",
+      "question": "What needs to be recorded in a lesson plan?",
+      "relevant_sources": [
+        "PLAN-01"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 171,
+      "latency_ms": 547.2711001057178,
+      "returned_sources": [
+        "PLAN-01",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "PLAN-01-Q1",
+      "question": "What needs to be recorded in a lesson plan?",
+      "relevant_sources": [
+        "PLAN-01"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.25,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 351,
+      "latency_ms": 21.52159996330738,
+      "returned_sources": [
+        "PLAN-01",
+        "INCLUDE-03",
+        "INCLUDE-03",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "PLAN-01-Q2",
+      "question": "What belongs in a plan for one forty-minute period?",
+      "relevant_sources": [
+        "PLAN-01"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.25,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 414,
+      "latency_ms": 17.61230011470616,
+      "returned_sources": [
+        "PLAN-01",
+        "PROJECT-12",
+        "INCLUDE-03",
+        "QUIET-04"
+      ]
+    },
+    {
+      "id": "PLAN-01-Q2",
+      "question": "What belongs in a plan for one forty-minute period?",
+      "relevant_sources": [
+        "PLAN-01"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 171,
+      "latency_ms": 551.0915000922978,
+      "returned_sources": [
+        "PLAN-01",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "PLAN-01-Q3",
+      "question": "For tomorrow class I need the required planning fields, not a discussion activity.",
+      "relevant_sources": [
+        "PLAN-01"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 171,
+      "latency_ms": 600.6717998534441,
+      "returned_sources": [
+        "PLAN-01",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "PLAN-01-Q3",
+      "question": "For tomorrow class I need the required planning fields, not a discussion activity.",
+      "relevant_sources": [
+        "PLAN-01"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.0,
+      "coverage": 0,
+      "chunks": 4,
+      "words": 350,
+      "latency_ms": 21.939999889582396,
+      "returned_sources": [
+        "OFFLINE-10",
+        "OFFLINE-10",
+        "QUIET-04",
+        "SAFE-07"
+      ]
+    },
+    {
+      "id": "ASSESS-02-Q1",
+      "question": "What should formative feedback contain?",
+      "relevant_sources": [
+        "ASSESS-02"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 351,
+      "latency_ms": 14.307700097560883,
+      "returned_sources": [
+        "ASSESS-02",
+        "ASSESS-02",
+        "INCLUDE-03",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "ASSESS-02-Q1",
+      "question": "What should formative feedback contain?",
+      "relevant_sources": [
+        "ASSESS-02"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 181,
+      "latency_ms": 543.6601000837982,
+      "returned_sources": [
+        "ASSESS-02",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "ASSESS-02-Q2",
+      "question": "When should a teacher pause and reteach after a hinge question?",
+      "relevant_sources": [
+        "ASSESS-02"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 181,
+      "latency_ms": 570.8276000805199,
+      "returned_sources": [
+        "ASSESS-02",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "ASSESS-02-Q2",
+      "question": "When should a teacher pause and reteach after a hinge question?",
+      "relevant_sources": [
+        "ASSESS-02"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 355,
+      "latency_ms": 18.33159988746047,
+      "returned_sources": [
+        "QUIET-04",
+        "ASSESS-02",
+        "ASSESS-02",
+        "QUIET-04"
+      ]
+    },
+    {
+      "id": "ASSESS-02-Q3",
+      "question": "Please explain the two strengths and one next action feedback routine.",
+      "relevant_sources": [
+        "ASSESS-02"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 421,
+      "latency_ms": 15.566699905321002,
+      "returned_sources": [
+        "ASSESS-02",
+        "ASSESS-02",
+        "PLAN-01",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "ASSESS-02-Q3",
+      "question": "Please explain the two strengths and one next action feedback routine.",
+      "relevant_sources": [
+        "ASSESS-02"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 181,
+      "latency_ms": 475.97799985669553,
+      "returned_sources": [
+        "ASSESS-02",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "INCLUDE-03-Q1",
+      "question": "How can I support varied learning needs?",
+      "relevant_sources": [
+        "INCLUDE-03"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 170,
+      "latency_ms": 552.7013000100851,
+      "returned_sources": [
+        "INCLUDE-03",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "INCLUDE-03-Q1",
+      "question": "How can I support varied learning needs?",
+      "relevant_sources": [
+        "INCLUDE-03"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 275,
+      "latency_ms": 14.355000108480453,
+      "returned_sources": [
+        "INCLUDE-03",
+        "INCLUDE-03",
+        "PLAN-01",
+        "QUIET-04"
+      ]
+    },
+    {
+      "id": "INCLUDE-03-Q2",
+      "question": "What help can learners get while keeping the same ambitious objective?",
+      "relevant_sources": [
+        "INCLUDE-03"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 282,
+      "latency_ms": 15.536899911239743,
+      "returned_sources": [
+        "INCLUDE-03",
+        "PLAN-01",
+        "INCLUDE-03",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "INCLUDE-03-Q2",
+      "question": "What help can learners get while keeping the same ambitious objective?",
+      "relevant_sources": [
+        "INCLUDE-03"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 170,
+      "latency_ms": 553.6112000700086,
+      "returned_sources": [
+        "INCLUDE-03",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "INCLUDE-03-Q3",
+      "question": "A learner is struggling with instructions; which scaffolds and learning-support steps are recommended?",
+      "relevant_sources": [
+        "INCLUDE-03"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 170,
+      "latency_ms": 672.5127000827342,
+      "returned_sources": [
+        "INCLUDE-03",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "INCLUDE-03-Q3",
+      "question": "A learner is struggling with instructions; which scaffolds and learning-support steps are recommended?",
+      "relevant_sources": [
+        "INCLUDE-03"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 341,
+      "latency_ms": 26.14409988746047,
+      "returned_sources": [
+        "INCLUDE-03",
+        "INCLUDE-03",
+        "PLAN-01",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "QUIET-04-Q1",
+      "question": "What roles help a group of four discuss?",
+      "relevant_sources": [
+        "QUIET-04"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 344,
+      "latency_ms": 20.529800094664097,
+      "returned_sources": [
+        "QUIET-04",
+        "QUIET-04",
+        "INCLUDE-03",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "QUIET-04-Q1",
+      "question": "What roles help a group of four discuss?",
+      "relevant_sources": [
+        "QUIET-04"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 621.5483001433313,
+      "returned_sources": [
+        "QUIET-04",
+        "QUIET-04"
+      ]
+    },
+    {
+      "id": "QUIET-04-Q2",
+      "question": "How do I encourage pupils who do not volunteer to speak?",
+      "relevant_sources": [
+        "QUIET-04"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 0.0,
+      "coverage": 0,
+      "chunks": 2,
+      "words": 181,
+      "latency_ms": 558.1102999858558,
+      "returned_sources": [
+        "ASSESS-02",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "QUIET-04-Q2",
+      "question": "How do I encourage pupils who do not volunteer to speak?",
+      "relevant_sources": [
+        "QUIET-04"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.25,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 421,
+      "latency_ms": 17.07420009188354,
+      "returned_sources": [
+        "QUIET-04",
+        "SAFE-07",
+        "ASSESS-02",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "QUIET-04-Q3",
+      "question": "Four quiet learners: chair, questioner, evidence finder, summariser\u2014how do we use these roles?",
+      "relevant_sources": [
+        "QUIET-04"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 275,
+      "latency_ms": 31.35069995187223,
+      "returned_sources": [
+        "QUIET-04",
+        "QUIET-04",
+        "INCLUDE-03",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "QUIET-04-Q3",
+      "question": "Four quiet learners: chair, questioner, evidence finder, summariser\u2014how do we use these roles?",
+      "relevant_sources": [
+        "QUIET-04"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 713.6934001464397,
+      "returned_sources": [
+        "QUIET-04",
+        "QUIET-04"
+      ]
+    },
+    {
+      "id": "AI-05-Q1",
+      "question": "What AI use is permitted?",
+      "relevant_sources": [
+        "AI-05"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 168,
+      "latency_ms": 655.8707000222057,
+      "returned_sources": [
+        "AI-05",
+        "AI-05"
+      ]
+    },
+    {
+      "id": "AI-05-Q1",
+      "question": "What AI use is permitted?",
+      "relevant_sources": [
+        "AI-05"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 342,
+      "latency_ms": 14.134699944406748,
+      "returned_sources": [
+        "AI-05",
+        "AI-05",
+        "OFFLINE-10",
+        "OFFLINE-10"
+      ]
+    },
+    {
+      "id": "AI-05-Q2",
+      "question": "What details belong in a disclosure of AI assistance?",
+      "relevant_sources": [
+        "AI-05"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 338,
+      "latency_ms": 22.81499980017543,
+      "returned_sources": [
+        "AI-05",
+        "AI-05",
+        "DATA-06",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "AI-05-Q2",
+      "question": "What details belong in a disclosure of AI assistance?",
+      "relevant_sources": [
+        "AI-05"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 168,
+      "latency_ms": 591.5486000012606,
+      "returned_sources": [
+        "AI-05",
+        "AI-05"
+      ]
+    },
+    {
+      "id": "AI-05-Q3",
+      "question": "Can a student use AI during supervised assessment, and can detector scores prove misconduct?",
+      "relevant_sources": [
+        "AI-05"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 168,
+      "latency_ms": 543.1319999042898,
+      "returned_sources": [
+        "AI-05",
+        "AI-05"
+      ]
+    },
+    {
+      "id": "AI-05-Q3",
+      "question": "Can a student use AI during supervised assessment, and can detector scores prove misconduct?",
+      "relevant_sources": [
+        "AI-05"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 338,
+      "latency_ms": 24.014499969780445,
+      "returned_sources": [
+        "AI-05",
+        "AI-05",
+        "INCLUDE-03",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "DATA-06-Q1",
+      "question": "What information must be removed from shared screenshots?",
+      "relevant_sources": [
+        "DATA-06"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 347,
+      "latency_ms": 15.877899946644902,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09",
+        "DATA-06",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "DATA-06-Q1",
+      "question": "What information must be removed from shared screenshots?",
+      "relevant_sources": [
+        "DATA-06"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 574.756900081411,
+      "returned_sources": [
+        "DATA-06",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "DATA-06-Q2",
+      "question": "Is publishing a classroom register in a public code repository permitted?",
+      "relevant_sources": [
+        "DATA-06"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 606.9563999772072,
+      "returned_sources": [
+        "DATA-06",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "DATA-06-Q2",
+      "question": "Is publishing a classroom register in a public code repository permitted?",
+      "relevant_sources": [
+        "DATA-06"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.25,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 341,
+      "latency_ms": 18.053899984806776,
+      "returned_sources": [
+        "AI-05",
+        "PROJECT-12",
+        "DATA-06",
+        "AI-05"
+      ]
+    },
+    {
+      "id": "DATA-06-Q3",
+      "question": "There was an accidental disclosure of student records. What should the teacher do next?",
+      "relevant_sources": [
+        "DATA-06"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 275,
+      "latency_ms": 23.44670007005334,
+      "returned_sources": [
+        "DATA-06",
+        "DATA-06",
+        "PROJECT-12",
+        "AI-05"
+      ]
+    },
+    {
+      "id": "DATA-06-Q3",
+      "question": "There was an accidental disclosure of student records. What should the teacher do next?",
+      "relevant_sources": [
+        "DATA-06"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 597.1019000280648,
+      "returned_sources": [
+        "DATA-06",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "SAFE-07-Q1",
+      "question": "Who receives safeguarding reports?",
+      "relevant_sources": [
+        "SAFE-07"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 176,
+      "latency_ms": 533.4970999974757,
+      "returned_sources": [
+        "SAFE-07",
+        "SAFE-07"
+      ]
+    },
+    {
+      "id": "SAFE-07-Q1",
+      "question": "Who receives safeguarding reports?",
+      "relevant_sources": [
+        "SAFE-07"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 280,
+      "latency_ms": 13.90050002373755,
+      "returned_sources": [
+        "SAFE-07",
+        "SAFE-07",
+        "DATA-06",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "SAFE-07-Q2",
+      "question": "A child shares a safety concern: what do I record and whom do I tell?",
+      "relevant_sources": [
+        "SAFE-07"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 350,
+      "latency_ms": 20.780400140210986,
+      "returned_sources": [
+        "SAFE-07",
+        "SAFE-07",
+        "DATA-06",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "SAFE-07-Q2",
+      "question": "A child shares a safety concern: what do I record and whom do I tell?",
+      "relevant_sources": [
+        "SAFE-07"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 176,
+      "latency_ms": 622.1704999916255,
+      "returned_sources": [
+        "SAFE-07",
+        "SAFE-07"
+      ]
+    },
+    {
+      "id": "SAFE-07-Q3",
+      "question": "If the designated safeguarding lead cannot be reached, who is the escalation contact?",
+      "relevant_sources": [
+        "SAFE-07"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 176,
+      "latency_ms": 645.9478999022394,
+      "returned_sources": [
+        "SAFE-07",
+        "SAFE-07"
+      ]
+    },
+    {
+      "id": "SAFE-07-Q3",
+      "question": "If the designated safeguarding lead cannot be reached, who is the escalation contact?",
+      "relevant_sources": [
+        "SAFE-07"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 280,
+      "latency_ms": 18.69619986973703,
+      "returned_sources": [
+        "SAFE-07",
+        "SAFE-07",
+        "DATA-06",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "EXCEL-08-Q1",
+      "question": "How is current stock calculated?",
+      "relevant_sources": [
+        "EXCEL-08"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 338,
+      "latency_ms": 13.00989999435842,
+      "returned_sources": [
+        "EXCEL-08",
+        "EXCEL-08",
+        "OFFLINE-10",
+        "SOURCES-11"
+      ]
+    },
+    {
+      "id": "EXCEL-08-Q1",
+      "question": "How is current stock calculated?",
+      "relevant_sources": [
+        "EXCEL-08"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 172,
+      "latency_ms": 606.2241001054645,
+      "returned_sources": [
+        "EXCEL-08",
+        "EXCEL-08"
+      ]
+    },
+    {
+      "id": "EXCEL-08-Q2",
+      "question": "Opening stock 20, incoming 5, outgoing 8: what is left and when should a reorder be flagged?",
+      "relevant_sources": [
+        "EXCEL-08"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 172,
+      "latency_ms": 704.4215002097189,
+      "returned_sources": [
+        "EXCEL-08",
+        "EXCEL-08"
+      ]
+    },
+    {
+      "id": "EXCEL-08-Q2",
+      "question": "Opening stock 20, incoming 5, outgoing 8: what is left and when should a reorder be flagged?",
+      "relevant_sources": [
+        "EXCEL-08"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 353,
+      "latency_ms": 22.8110000025481,
+      "returned_sources": [
+        "EXCEL-08",
+        "EXCEL-08",
+        "OFFLINE-10",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "EXCEL-08-Q3",
+      "question": "Give the spreadsheet formula for current stock using D2, E2 and F2, plus the threshold condition.",
+      "relevant_sources": [
+        "EXCEL-08"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 412,
+      "latency_ms": 22.353099891915917,
+      "returned_sources": [
+        "EXCEL-08",
+        "EXCEL-08",
+        "OFFLINE-10",
+        "EVIDENCE-09"
+      ]
+    },
+    {
+      "id": "EXCEL-08-Q3",
+      "question": "Give the spreadsheet formula for current stock using D2, E2 and F2, plus the threshold condition.",
+      "relevant_sources": [
+        "EXCEL-08"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 172,
+      "latency_ms": 768.9598998986185,
+      "returned_sources": [
+        "EXCEL-08",
+        "EXCEL-08"
+      ]
+    },
+    {
+      "id": "EVIDENCE-09-Q1",
+      "question": "What should accompany a practical screenshot?",
+      "relevant_sources": [
+        "EVIDENCE-09"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 173,
+      "latency_ms": 522.1506000962108,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09"
+      ]
+    },
+    {
+      "id": "EVIDENCE-09-Q1",
+      "question": "What should accompany a practical screenshot?",
+      "relevant_sources": [
+        "EVIDENCE-09"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 343,
+      "latency_ms": 12.793600093573332,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09",
+        "SOURCES-11",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "EVIDENCE-09-Q2",
+      "question": "Which three explanations must go underneath each screenshot of my work?",
+      "relevant_sources": [
+        "EVIDENCE-09"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 344,
+      "latency_ms": 16.164399916306138,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09",
+        "PLAN-01",
+        "SOURCES-11"
+      ]
+    },
+    {
+      "id": "EVIDENCE-09-Q2",
+      "question": "Which three explanations must go underneath each screenshot of my work?",
+      "relevant_sources": [
+        "EVIDENCE-09"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 173,
+      "latency_ms": 532.8226001001894,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09"
+      ]
+    },
+    {
+      "id": "EVIDENCE-09-Q3",
+      "question": "My screenshot only shows a final number. What else makes it useful evidence of a spreadsheet formula?",
+      "relevant_sources": [
+        "EVIDENCE-09"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 173,
+      "latency_ms": 642.1002999413759,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09"
+      ]
+    },
+    {
+      "id": "EVIDENCE-09-Q3",
+      "question": "My screenshot only shows a final number. What else makes it useful evidence of a spreadsheet formula?",
+      "relevant_sources": [
+        "EVIDENCE-09"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 413,
+      "latency_ms": 23.851499892771244,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09",
+        "EXCEL-08",
+        "OFFLINE-10"
+      ]
+    },
+    {
+      "id": "OFFLINE-10-Q1",
+      "question": "What can we do when computers are unavailable?",
+      "relevant_sources": [
+        "OFFLINE-10"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 284,
+      "latency_ms": 16.936799976974726,
+      "returned_sources": [
+        "OFFLINE-10",
+        "SAFE-07",
+        "OFFLINE-10",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "OFFLINE-10-Q1",
+      "question": "What can we do when computers are unavailable?",
+      "relevant_sources": [
+        "OFFLINE-10"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 528.4663999918848,
+      "returned_sources": [
+        "OFFLINE-10",
+        "OFFLINE-10"
+      ]
+    },
+    {
+      "id": "OFFLINE-10-Q2",
+      "question": "How can pupils practise spreadsheet reasoning using only printed paper?",
+      "relevant_sources": [
+        "OFFLINE-10"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 616.5181000251323,
+      "returned_sources": [
+        "OFFLINE-10",
+        "OFFLINE-10"
+      ]
+    },
+    {
+      "id": "OFFLINE-10-Q2",
+      "question": "How can pupils practise spreadsheet reasoning using only printed paper?",
+      "relevant_sources": [
+        "OFFLINE-10"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 414,
+      "latency_ms": 23.035800084471703,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "OFFLINE-10",
+        "OFFLINE-10",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "OFFLINE-10-Q3",
+      "question": "Can manual inventory calculations on paper demonstrate actual software operation?",
+      "relevant_sources": [
+        "OFFLINE-10"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 414,
+      "latency_ms": 15.16880001872778,
+      "returned_sources": [
+        "OFFLINE-10",
+        "OFFLINE-10",
+        "EXCEL-08",
+        "EVIDENCE-09"
+      ]
+    },
+    {
+      "id": "OFFLINE-10-Q3",
+      "question": "Can manual inventory calculations on paper demonstrate actual software operation?",
+      "relevant_sources": [
+        "OFFLINE-10"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 702.17559998855,
+      "returned_sources": [
+        "OFFLINE-10",
+        "OFFLINE-10"
+      ]
+    },
+    {
+      "id": "SOURCES-11-Q1",
+      "question": "How should students evaluate an article?",
+      "relevant_sources": [
+        "SOURCES-11"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 166,
+      "latency_ms": 628.7229000590742,
+      "returned_sources": [
+        "SOURCES-11",
+        "SOURCES-11"
+      ]
+    },
+    {
+      "id": "SOURCES-11-Q1",
+      "question": "How should students evaluate an article?",
+      "relevant_sources": [
+        "SOURCES-11"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 406,
+      "latency_ms": 16.45909994840622,
+      "returned_sources": [
+        "SOURCES-11",
+        "SOURCES-11",
+        "ASSESS-02",
+        "AI-05"
+      ]
+    },
+    {
+      "id": "SOURCES-11-Q2",
+      "question": "What should I record and verify before relying on a digital-society news article?",
+      "relevant_sources": [
+        "SOURCES-11"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 339,
+      "latency_ms": 21.177500020712614,
+      "returned_sources": [
+        "SOURCES-11",
+        "SOURCES-11",
+        "PROJECT-12",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "SOURCES-11-Q2",
+      "question": "What should I record and verify before relying on a digital-society news article?",
+      "relevant_sources": [
+        "SOURCES-11"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 166,
+      "latency_ms": 588.5034999810159,
+      "returned_sources": [
+        "SOURCES-11",
+        "SOURCES-11"
+      ]
+    },
+    {
+      "id": "SOURCES-11-Q3",
+      "question": "Is a recent date and polished website enough to trust a claim? Explain the evidence checks.",
+      "relevant_sources": [
+        "SOURCES-11"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 166,
+      "latency_ms": 581.840000115335,
+      "returned_sources": [
+        "SOURCES-11",
+        "SOURCES-11"
+      ]
+    },
+    {
+      "id": "SOURCES-11-Q3",
+      "question": "Is a recent date and polished website enough to trust a claim? Explain the evidence checks.",
+      "relevant_sources": [
+        "SOURCES-11"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 339,
+      "latency_ms": 29.744999948889017,
+      "returned_sources": [
+        "SOURCES-11",
+        "SOURCES-11",
+        "PROJECT-12",
+        "EVIDENCE-09"
+      ]
+    },
+    {
+      "id": "PROJECT-12-Q1",
+      "question": "What is the fictional project deadline?",
+      "relevant_sources": [
+        "PROJECT-12"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.25,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 480,
+      "latency_ms": 19.45489994250238,
+      "returned_sources": [
+        "PROJECT-12",
+        "SAFE-07",
+        "AI-05",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "PROJECT-12-Q1",
+      "question": "What is the fictional project deadline?",
+      "relevant_sources": [
+        "PROJECT-12"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 173,
+      "latency_ms": 576.2052000500262,
+      "returned_sources": [
+        "PROJECT-12",
+        "PROJECT-12"
+      ]
+    },
+    {
+      "id": "PROJECT-12-Q2",
+      "question": "What are the plan, prototype, and final-product checkpoints and how do extensions work?",
+      "relevant_sources": [
+        "PROJECT-12"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 173,
+      "latency_ms": 583.7789000943303,
+      "returned_sources": [
+        "PROJECT-12",
+        "PROJECT-12"
+      ]
+    },
+    {
+      "id": "PROJECT-12-Q2",
+      "question": "What are the plan, prototype, and final-product checkpoints and how do extensions work?",
+      "relevant_sources": [
+        "PROJECT-12"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 278,
+      "latency_ms": 23.797699948772788,
+      "returned_sources": [
+        "PROJECT-12",
+        "PROJECT-12",
+        "OFFLINE-10",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "PROJECT-12-Q3",
+      "question": "I need the submission time on 7 December 2026 and the procedure for requesting more time.",
+      "relevant_sources": [
+        "PROJECT-12"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 2,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 347,
+      "latency_ms": 19.68450006097555,
+      "returned_sources": [
+        "PROJECT-12",
+        "PROJECT-12",
+        "PLAN-01",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "PROJECT-12-Q3",
+      "question": "I need the submission time on 7 December 2026 and the procedure for requesting more time.",
+      "relevant_sources": [
+        "PROJECT-12"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 2,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 173,
+      "latency_ms": 668.1571998633444,
+      "returned_sources": [
+        "PROJECT-12",
+        "PROJECT-12"
+      ]
+    },
+    {
+      "id": "PLAN-01-Q1",
+      "question": "What needs to be recorded in a lesson plan?",
+      "relevant_sources": [
+        "PLAN-01"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.25,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 351,
+      "latency_ms": 20.74379986152053,
+      "returned_sources": [
+        "PLAN-01",
+        "INCLUDE-03",
+        "INCLUDE-03",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "PLAN-01-Q1",
+      "question": "What needs to be recorded in a lesson plan?",
+      "relevant_sources": [
+        "PLAN-01"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 171,
+      "latency_ms": 603.9487000089139,
+      "returned_sources": [
+        "PLAN-01",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "PLAN-01-Q2",
+      "question": "What belongs in a plan for one forty-minute period?",
+      "relevant_sources": [
+        "PLAN-01"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 171,
+      "latency_ms": 622.7764999493957,
+      "returned_sources": [
+        "PLAN-01",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "PLAN-01-Q2",
+      "question": "What belongs in a plan for one forty-minute period?",
+      "relevant_sources": [
+        "PLAN-01"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.25,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 414,
+      "latency_ms": 20.580200012773275,
+      "returned_sources": [
+        "PLAN-01",
+        "PROJECT-12",
+        "INCLUDE-03",
+        "QUIET-04"
+      ]
+    },
+    {
+      "id": "PLAN-01-Q3",
+      "question": "For tomorrow class I need the required planning fields, not a discussion activity.",
+      "relevant_sources": [
+        "PLAN-01"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.0,
+      "coverage": 0,
+      "chunks": 4,
+      "words": 350,
+      "latency_ms": 20.47610003501177,
+      "returned_sources": [
+        "OFFLINE-10",
+        "OFFLINE-10",
+        "QUIET-04",
+        "SAFE-07"
+      ]
+    },
+    {
+      "id": "PLAN-01-Q3",
+      "question": "For tomorrow class I need the required planning fields, not a discussion activity.",
+      "relevant_sources": [
+        "PLAN-01"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 171,
+      "latency_ms": 643.4154000598937,
+      "returned_sources": [
+        "PLAN-01",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "ASSESS-02-Q1",
+      "question": "What should formative feedback contain?",
+      "relevant_sources": [
+        "ASSESS-02"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 181,
+      "latency_ms": 625.5869998130947,
+      "returned_sources": [
+        "ASSESS-02",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "ASSESS-02-Q1",
+      "question": "What should formative feedback contain?",
+      "relevant_sources": [
+        "ASSESS-02"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 351,
+      "latency_ms": 20.467099966481328,
+      "returned_sources": [
+        "ASSESS-02",
+        "ASSESS-02",
+        "INCLUDE-03",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "ASSESS-02-Q2",
+      "question": "When should a teacher pause and reteach after a hinge question?",
+      "relevant_sources": [
+        "ASSESS-02"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 355,
+      "latency_ms": 30.15060001052916,
+      "returned_sources": [
+        "QUIET-04",
+        "ASSESS-02",
+        "ASSESS-02",
+        "QUIET-04"
+      ]
+    },
+    {
+      "id": "ASSESS-02-Q2",
+      "question": "When should a teacher pause and reteach after a hinge question?",
+      "relevant_sources": [
+        "ASSESS-02"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 181,
+      "latency_ms": 777.9220000375062,
+      "returned_sources": [
+        "ASSESS-02",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "ASSESS-02-Q3",
+      "question": "Please explain the two strengths and one next action feedback routine.",
+      "relevant_sources": [
+        "ASSESS-02"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 181,
+      "latency_ms": 625.0076999422163,
+      "returned_sources": [
+        "ASSESS-02",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "ASSESS-02-Q3",
+      "question": "Please explain the two strengths and one next action feedback routine.",
+      "relevant_sources": [
+        "ASSESS-02"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 421,
+      "latency_ms": 19.339099992066622,
+      "returned_sources": [
+        "ASSESS-02",
+        "ASSESS-02",
+        "PLAN-01",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "INCLUDE-03-Q1",
+      "question": "How can I support varied learning needs?",
+      "relevant_sources": [
+        "INCLUDE-03"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 275,
+      "latency_ms": 16.038700006902218,
+      "returned_sources": [
+        "INCLUDE-03",
+        "INCLUDE-03",
+        "PLAN-01",
+        "QUIET-04"
+      ]
+    },
+    {
+      "id": "INCLUDE-03-Q1",
+      "question": "How can I support varied learning needs?",
+      "relevant_sources": [
+        "INCLUDE-03"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 170,
+      "latency_ms": 584.9528999533504,
+      "returned_sources": [
+        "INCLUDE-03",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "INCLUDE-03-Q2",
+      "question": "What help can learners get while keeping the same ambitious objective?",
+      "relevant_sources": [
+        "INCLUDE-03"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 170,
+      "latency_ms": 565.1211999356747,
+      "returned_sources": [
+        "INCLUDE-03",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "INCLUDE-03-Q2",
+      "question": "What help can learners get while keeping the same ambitious objective?",
+      "relevant_sources": [
+        "INCLUDE-03"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 282,
+      "latency_ms": 16.438799910247326,
+      "returned_sources": [
+        "INCLUDE-03",
+        "PLAN-01",
+        "INCLUDE-03",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "INCLUDE-03-Q3",
+      "question": "A learner is struggling with instructions; which scaffolds and learning-support steps are recommended?",
+      "relevant_sources": [
+        "INCLUDE-03"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 341,
+      "latency_ms": 21.270800149068236,
+      "returned_sources": [
+        "INCLUDE-03",
+        "INCLUDE-03",
+        "PLAN-01",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "INCLUDE-03-Q3",
+      "question": "A learner is struggling with instructions; which scaffolds and learning-support steps are recommended?",
+      "relevant_sources": [
+        "INCLUDE-03"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 170,
+      "latency_ms": 591.9681000523269,
+      "returned_sources": [
+        "INCLUDE-03",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "QUIET-04-Q1",
+      "question": "What roles help a group of four discuss?",
+      "relevant_sources": [
+        "QUIET-04"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 561.9098001625389,
+      "returned_sources": [
+        "QUIET-04",
+        "QUIET-04"
+      ]
+    },
+    {
+      "id": "QUIET-04-Q1",
+      "question": "What roles help a group of four discuss?",
+      "relevant_sources": [
+        "QUIET-04"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 344,
+      "latency_ms": 18.434699857607484,
+      "returned_sources": [
+        "QUIET-04",
+        "QUIET-04",
+        "INCLUDE-03",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "QUIET-04-Q2",
+      "question": "How do I encourage pupils who do not volunteer to speak?",
+      "relevant_sources": [
+        "QUIET-04"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.25,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 421,
+      "latency_ms": 18.575299996882677,
+      "returned_sources": [
+        "QUIET-04",
+        "SAFE-07",
+        "ASSESS-02",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "QUIET-04-Q2",
+      "question": "How do I encourage pupils who do not volunteer to speak?",
+      "relevant_sources": [
+        "QUIET-04"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 0.0,
+      "coverage": 0,
+      "chunks": 2,
+      "words": 181,
+      "latency_ms": 553.937999997288,
+      "returned_sources": [
+        "ASSESS-02",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "QUIET-04-Q3",
+      "question": "Four quiet learners: chair, questioner, evidence finder, summariser\u2014how do we use these roles?",
+      "relevant_sources": [
+        "QUIET-04"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 608.2410998642445,
+      "returned_sources": [
+        "QUIET-04",
+        "QUIET-04"
+      ]
+    },
+    {
+      "id": "QUIET-04-Q3",
+      "question": "Four quiet learners: chair, questioner, evidence finder, summariser\u2014how do we use these roles?",
+      "relevant_sources": [
+        "QUIET-04"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 275,
+      "latency_ms": 29.23500002361834,
+      "returned_sources": [
+        "QUIET-04",
+        "QUIET-04",
+        "INCLUDE-03",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "AI-05-Q1",
+      "question": "What AI use is permitted?",
+      "relevant_sources": [
+        "AI-05"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 342,
+      "latency_ms": 17.862399807199836,
+      "returned_sources": [
+        "AI-05",
+        "AI-05",
+        "OFFLINE-10",
+        "OFFLINE-10"
+      ]
+    },
+    {
+      "id": "AI-05-Q1",
+      "question": "What AI use is permitted?",
+      "relevant_sources": [
+        "AI-05"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 168,
+      "latency_ms": 518.4132000431418,
+      "returned_sources": [
+        "AI-05",
+        "AI-05"
+      ]
+    },
+    {
+      "id": "AI-05-Q2",
+      "question": "What details belong in a disclosure of AI assistance?",
+      "relevant_sources": [
+        "AI-05"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 168,
+      "latency_ms": 545.184499816969,
+      "returned_sources": [
+        "AI-05",
+        "AI-05"
+      ]
+    },
+    {
+      "id": "AI-05-Q2",
+      "question": "What details belong in a disclosure of AI assistance?",
+      "relevant_sources": [
+        "AI-05"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 338,
+      "latency_ms": 19.66570015065372,
+      "returned_sources": [
+        "AI-05",
+        "AI-05",
+        "DATA-06",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "AI-05-Q3",
+      "question": "Can a student use AI during supervised assessment, and can detector scores prove misconduct?",
+      "relevant_sources": [
+        "AI-05"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 338,
+      "latency_ms": 17.50810001976788,
+      "returned_sources": [
+        "AI-05",
+        "AI-05",
+        "INCLUDE-03",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "AI-05-Q3",
+      "question": "Can a student use AI during supervised assessment, and can detector scores prove misconduct?",
+      "relevant_sources": [
+        "AI-05"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 168,
+      "latency_ms": 521.356699988246,
+      "returned_sources": [
+        "AI-05",
+        "AI-05"
+      ]
+    },
+    {
+      "id": "DATA-06-Q1",
+      "question": "What information must be removed from shared screenshots?",
+      "relevant_sources": [
+        "DATA-06"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 519.2495998926461,
+      "returned_sources": [
+        "DATA-06",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "DATA-06-Q1",
+      "question": "What information must be removed from shared screenshots?",
+      "relevant_sources": [
+        "DATA-06"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 347,
+      "latency_ms": 14.76320018991828,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09",
+        "DATA-06",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "DATA-06-Q2",
+      "question": "Is publishing a classroom register in a public code repository permitted?",
+      "relevant_sources": [
+        "DATA-06"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.25,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 341,
+      "latency_ms": 18.106000032275915,
+      "returned_sources": [
+        "AI-05",
+        "PROJECT-12",
+        "DATA-06",
+        "AI-05"
+      ]
+    },
+    {
+      "id": "DATA-06-Q2",
+      "question": "Is publishing a classroom register in a public code repository permitted?",
+      "relevant_sources": [
+        "DATA-06"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 562.53039999865,
+      "returned_sources": [
+        "DATA-06",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "DATA-06-Q3",
+      "question": "There was an accidental disclosure of student records. What should the teacher do next?",
+      "relevant_sources": [
+        "DATA-06"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 502.93499999679625,
+      "returned_sources": [
+        "DATA-06",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "DATA-06-Q3",
+      "question": "There was an accidental disclosure of student records. What should the teacher do next?",
+      "relevant_sources": [
+        "DATA-06"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 275,
+      "latency_ms": 20.1753000728786,
+      "returned_sources": [
+        "DATA-06",
+        "DATA-06",
+        "PROJECT-12",
+        "AI-05"
+      ]
+    },
+    {
+      "id": "SAFE-07-Q1",
+      "question": "Who receives safeguarding reports?",
+      "relevant_sources": [
+        "SAFE-07"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 280,
+      "latency_ms": 13.58329993672669,
+      "returned_sources": [
+        "SAFE-07",
+        "SAFE-07",
+        "DATA-06",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "SAFE-07-Q1",
+      "question": "Who receives safeguarding reports?",
+      "relevant_sources": [
+        "SAFE-07"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 176,
+      "latency_ms": 546.5675999876112,
+      "returned_sources": [
+        "SAFE-07",
+        "SAFE-07"
+      ]
+    },
+    {
+      "id": "SAFE-07-Q2",
+      "question": "A child shares a safety concern: what do I record and whom do I tell?",
+      "relevant_sources": [
+        "SAFE-07"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 176,
+      "latency_ms": 536.832100013271,
+      "returned_sources": [
+        "SAFE-07",
+        "SAFE-07"
+      ]
+    },
+    {
+      "id": "SAFE-07-Q2",
+      "question": "A child shares a safety concern: what do I record and whom do I tell?",
+      "relevant_sources": [
+        "SAFE-07"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 350,
+      "latency_ms": 18.954699859023094,
+      "returned_sources": [
+        "SAFE-07",
+        "SAFE-07",
+        "DATA-06",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "SAFE-07-Q3",
+      "question": "If the designated safeguarding lead cannot be reached, who is the escalation contact?",
+      "relevant_sources": [
+        "SAFE-07"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 280,
+      "latency_ms": 20.315099973231554,
+      "returned_sources": [
+        "SAFE-07",
+        "SAFE-07",
+        "DATA-06",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "SAFE-07-Q3",
+      "question": "If the designated safeguarding lead cannot be reached, who is the escalation contact?",
+      "relevant_sources": [
+        "SAFE-07"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 176,
+      "latency_ms": 581.7241999320686,
+      "returned_sources": [
+        "SAFE-07",
+        "SAFE-07"
+      ]
+    },
+    {
+      "id": "EXCEL-08-Q1",
+      "question": "How is current stock calculated?",
+      "relevant_sources": [
+        "EXCEL-08"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 172,
+      "latency_ms": 594.7169999126345,
+      "returned_sources": [
+        "EXCEL-08",
+        "EXCEL-08"
+      ]
+    },
+    {
+      "id": "EXCEL-08-Q1",
+      "question": "How is current stock calculated?",
+      "relevant_sources": [
+        "EXCEL-08"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 338,
+      "latency_ms": 15.934400027617812,
+      "returned_sources": [
+        "EXCEL-08",
+        "EXCEL-08",
+        "OFFLINE-10",
+        "SOURCES-11"
+      ]
+    },
+    {
+      "id": "EXCEL-08-Q2",
+      "question": "Opening stock 20, incoming 5, outgoing 8: what is left and when should a reorder be flagged?",
+      "relevant_sources": [
+        "EXCEL-08"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 353,
+      "latency_ms": 24.39380018040538,
+      "returned_sources": [
+        "EXCEL-08",
+        "EXCEL-08",
+        "OFFLINE-10",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "EXCEL-08-Q2",
+      "question": "Opening stock 20, incoming 5, outgoing 8: what is left and when should a reorder be flagged?",
+      "relevant_sources": [
+        "EXCEL-08"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 172,
+      "latency_ms": 729.6476999763399,
+      "returned_sources": [
+        "EXCEL-08",
+        "EXCEL-08"
+      ]
+    },
+    {
+      "id": "EXCEL-08-Q3",
+      "question": "Give the spreadsheet formula for current stock using D2, E2 and F2, plus the threshold condition.",
+      "relevant_sources": [
+        "EXCEL-08"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 172,
+      "latency_ms": 822.2742001526058,
+      "returned_sources": [
+        "EXCEL-08",
+        "EXCEL-08"
+      ]
+    },
+    {
+      "id": "EXCEL-08-Q3",
+      "question": "Give the spreadsheet formula for current stock using D2, E2 and F2, plus the threshold condition.",
+      "relevant_sources": [
+        "EXCEL-08"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 412,
+      "latency_ms": 26.313899783417583,
+      "returned_sources": [
+        "EXCEL-08",
+        "EXCEL-08",
+        "OFFLINE-10",
+        "EVIDENCE-09"
+      ]
+    },
+    {
+      "id": "EVIDENCE-09-Q1",
+      "question": "What should accompany a practical screenshot?",
+      "relevant_sources": [
+        "EVIDENCE-09"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 343,
+      "latency_ms": 15.20910020917654,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09",
+        "SOURCES-11",
+        "INCLUDE-03"
+      ]
+    },
+    {
+      "id": "EVIDENCE-09-Q1",
+      "question": "What should accompany a practical screenshot?",
+      "relevant_sources": [
+        "EVIDENCE-09"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 173,
+      "latency_ms": 552.6773000601679,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09"
+      ]
+    },
+    {
+      "id": "EVIDENCE-09-Q2",
+      "question": "Which three explanations must go underneath each screenshot of my work?",
+      "relevant_sources": [
+        "EVIDENCE-09"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 173,
+      "latency_ms": 559.336300007999,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09"
+      ]
+    },
+    {
+      "id": "EVIDENCE-09-Q2",
+      "question": "Which three explanations must go underneath each screenshot of my work?",
+      "relevant_sources": [
+        "EVIDENCE-09"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 344,
+      "latency_ms": 20.472400123253465,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09",
+        "PLAN-01",
+        "SOURCES-11"
+      ]
+    },
+    {
+      "id": "EVIDENCE-09-Q3",
+      "question": "My screenshot only shows a final number. What else makes it useful evidence of a spreadsheet formula?",
+      "relevant_sources": [
+        "EVIDENCE-09"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 413,
+      "latency_ms": 22.356299916282296,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09",
+        "EXCEL-08",
+        "OFFLINE-10"
+      ]
+    },
+    {
+      "id": "EVIDENCE-09-Q3",
+      "question": "My screenshot only shows a final number. What else makes it useful evidence of a spreadsheet formula?",
+      "relevant_sources": [
+        "EVIDENCE-09"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 173,
+      "latency_ms": 668.0935001932085,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "EVIDENCE-09"
+      ]
+    },
+    {
+      "id": "OFFLINE-10-Q1",
+      "question": "What can we do when computers are unavailable?",
+      "relevant_sources": [
+        "OFFLINE-10"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 530.7280998677015,
+      "returned_sources": [
+        "OFFLINE-10",
+        "OFFLINE-10"
+      ]
+    },
+    {
+      "id": "OFFLINE-10-Q1",
+      "question": "What can we do when computers are unavailable?",
+      "relevant_sources": [
+        "OFFLINE-10"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 284,
+      "latency_ms": 19.612299976870418,
+      "returned_sources": [
+        "OFFLINE-10",
+        "SAFE-07",
+        "OFFLINE-10",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "OFFLINE-10-Q2",
+      "question": "How can pupils practise spreadsheet reasoning using only printed paper?",
+      "relevant_sources": [
+        "OFFLINE-10"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 414,
+      "latency_ms": 21.959599805995822,
+      "returned_sources": [
+        "EVIDENCE-09",
+        "OFFLINE-10",
+        "OFFLINE-10",
+        "ASSESS-02"
+      ]
+    },
+    {
+      "id": "OFFLINE-10-Q2",
+      "question": "How can pupils practise spreadsheet reasoning using only printed paper?",
+      "relevant_sources": [
+        "OFFLINE-10"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 638.140199938789,
+      "returned_sources": [
+        "OFFLINE-10",
+        "OFFLINE-10"
+      ]
+    },
+    {
+      "id": "OFFLINE-10-Q3",
+      "question": "Can manual inventory calculations on paper demonstrate actual software operation?",
+      "relevant_sources": [
+        "OFFLINE-10"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 174,
+      "latency_ms": 632.4849999509752,
+      "returned_sources": [
+        "OFFLINE-10",
+        "OFFLINE-10"
+      ]
+    },
+    {
+      "id": "OFFLINE-10-Q3",
+      "question": "Can manual inventory calculations on paper demonstrate actual software operation?",
+      "relevant_sources": [
+        "OFFLINE-10"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 414,
+      "latency_ms": 15.201899921521544,
+      "returned_sources": [
+        "OFFLINE-10",
+        "OFFLINE-10",
+        "EXCEL-08",
+        "EVIDENCE-09"
+      ]
+    },
+    {
+      "id": "SOURCES-11-Q1",
+      "question": "How should students evaluate an article?",
+      "relevant_sources": [
+        "SOURCES-11"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 406,
+      "latency_ms": 16.48900005966425,
+      "returned_sources": [
+        "SOURCES-11",
+        "SOURCES-11",
+        "ASSESS-02",
+        "AI-05"
+      ]
+    },
+    {
+      "id": "SOURCES-11-Q1",
+      "question": "How should students evaluate an article?",
+      "relevant_sources": [
+        "SOURCES-11"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 166,
+      "latency_ms": 556.8679999560118,
+      "returned_sources": [
+        "SOURCES-11",
+        "SOURCES-11"
+      ]
+    },
+    {
+      "id": "SOURCES-11-Q2",
+      "question": "What should I record and verify before relying on a digital-society news article?",
+      "relevant_sources": [
+        "SOURCES-11"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 166,
+      "latency_ms": 614.0310000628233,
+      "returned_sources": [
+        "SOURCES-11",
+        "SOURCES-11"
+      ]
+    },
+    {
+      "id": "SOURCES-11-Q2",
+      "question": "What should I record and verify before relying on a digital-society news article?",
+      "relevant_sources": [
+        "SOURCES-11"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 339,
+      "latency_ms": 17.46680005453527,
+      "returned_sources": [
+        "SOURCES-11",
+        "SOURCES-11",
+        "PROJECT-12",
+        "DATA-06"
+      ]
+    },
+    {
+      "id": "SOURCES-11-Q3",
+      "question": "Is a recent date and polished website enough to trust a claim? Explain the evidence checks.",
+      "relevant_sources": [
+        "SOURCES-11"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 339,
+      "latency_ms": 18.750099930912256,
+      "returned_sources": [
+        "SOURCES-11",
+        "SOURCES-11",
+        "PROJECT-12",
+        "EVIDENCE-09"
+      ]
+    },
+    {
+      "id": "SOURCES-11-Q3",
+      "question": "Is a recent date and polished website enough to trust a claim? Explain the evidence checks.",
+      "relevant_sources": [
+        "SOURCES-11"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 166,
+      "latency_ms": 624.240200035274,
+      "returned_sources": [
+        "SOURCES-11",
+        "SOURCES-11"
+      ]
+    },
+    {
+      "id": "PROJECT-12-Q1",
+      "question": "What is the fictional project deadline?",
+      "relevant_sources": [
+        "PROJECT-12"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 173,
+      "latency_ms": 525.148400105536,
+      "returned_sources": [
+        "PROJECT-12",
+        "PROJECT-12"
+      ]
+    },
+    {
+      "id": "PROJECT-12-Q1",
+      "question": "What is the fictional project deadline?",
+      "relevant_sources": [
+        "PROJECT-12"
+      ],
+      "split": "development",
+      "condition": "direct",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.25,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 480,
+      "latency_ms": 16.79969998076558,
+      "returned_sources": [
+        "PROJECT-12",
+        "SAFE-07",
+        "AI-05",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "PROJECT-12-Q2",
+      "question": "What are the plan, prototype, and final-product checkpoints and how do extensions work?",
+      "relevant_sources": [
+        "PROJECT-12"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 278,
+      "latency_ms": 25.788099970668554,
+      "returned_sources": [
+        "PROJECT-12",
+        "PROJECT-12",
+        "OFFLINE-10",
+        "PLAN-01"
+      ]
+    },
+    {
+      "id": "PROJECT-12-Q2",
+      "question": "What are the plan, prototype, and final-product checkpoints and how do extensions work?",
+      "relevant_sources": [
+        "PROJECT-12"
+      ],
+      "split": "evaluation",
+      "condition": "paraphrase",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 173,
+      "latency_ms": 589.0537998639047,
+      "returned_sources": [
+        "PROJECT-12",
+        "PROJECT-12"
+      ]
+    },
+    {
+      "id": "PROJECT-12-Q3",
+      "question": "I need the submission time on 7 December 2026 and the procedure for requesting more time.",
+      "relevant_sources": [
+        "PROJECT-12"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "improved",
+      "repeat": 3,
+      "precision": 1.0,
+      "coverage": 1,
+      "chunks": 2,
+      "words": 173,
+      "latency_ms": 646.239599911496,
+      "returned_sources": [
+        "PROJECT-12",
+        "PROJECT-12"
+      ]
+    },
+    {
+      "id": "PROJECT-12-Q3",
+      "question": "I need the submission time on 7 December 2026 and the procedure for requesting more time.",
+      "relevant_sources": [
+        "PROJECT-12"
+      ],
+      "split": "evaluation",
+      "condition": "detailed",
+      "annotation": "Author-assigned source relevance; exactly one source topic per question.",
+      "mode": "baseline",
+      "repeat": 3,
+      "precision": 0.5,
+      "coverage": 1,
+      "chunks": 4,
+      "words": 347,
+      "latency_ms": 21.192400017753243,
+      "returned_sources": [
+        "PROJECT-12",
+        "PROJECT-12",
+        "PLAN-01",
+        "DATA-06"
+      ]
+    }
+  ],
+  "repeat_summary": {
+    "1": {
+      "baseline": {
+        "precision": 0.4479166666666667,
+        "coverage": 0.9583333333333334,
+        "chunks": 4,
+        "words": 351.4166666666667,
+        "latency_ms": 17.591416641759377
+      },
+      "improved": {
+        "precision": 0.9583333333333334,
+        "coverage": 0.9583333333333334,
+        "chunks": 2,
+        "words": 172.95833333333334,
+        "latency_ms": 522.1565416334973
+      }
+    },
+    "2": {
+      "baseline": {
+        "precision": 0.4479166666666667,
+        "coverage": 0.9583333333333334,
+        "chunks": 4,
+        "words": 351.4166666666667,
+        "latency_ms": 21.214687469182536
+      },
+      "improved": {
+        "precision": 0.9583333333333334,
+        "coverage": 0.9583333333333334,
+        "chunks": 2,
+        "words": 172.95833333333334,
+        "latency_ms": 612.1929750079289
+      }
+    },
+    "3": {
+      "baseline": {
+        "precision": 0.4479166666666667,
+        "coverage": 0.9583333333333334,
+        "chunks": 4,
+        "words": 351.4166666666667,
+        "latency_ms": 21.028587497615565
+      },
+      "improved": {
+        "precision": 0.9583333333333334,
+        "coverage": 0.9583333333333334,
+        "chunks": 2,
+        "words": 172.95833333333334,
+        "latency_ms": 615.1039333199151
+      }
+    }
+  },
+  "conditions": {
+    "detailed": {
+      "baseline": {
+        "precision": 0.4583333333333333,
+        "coverage": 0.9166666666666666,
+        "chunks": 4,
+        "words": 350.4166666666667,
+        "latency_ms": 20.77193609309486
+      },
+      "improved": {
+        "precision": 1.0,
+        "coverage": 1,
+        "chunks": 2,
+        "words": 172.66666666666666,
+        "latency_ms": 595.3981388657768
+      }
+    },
+    "direct": {
+      "baseline": {
+        "precision": 0.4583333333333333,
+        "coverage": 1,
+        "chunks": 4,
+        "words": 345.0833333333333,
+        "latency_ms": 15.661413891292694
+      },
+      "improved": {
+        "precision": 1.0,
+        "coverage": 1,
+        "chunks": 2,
+        "words": 172.66666666666666,
+        "latency_ms": 542.4301861332626
+      }
+    },
+    "paraphrase": {
+      "baseline": {
+        "precision": 0.4375,
+        "coverage": 1,
+        "chunks": 4,
+        "words": 352.4166666666667,
+        "latency_ms": 19.117858312610124
+      },
+      "improved": {
+        "precision": 0.9166666666666666,
+        "coverage": 0.9166666666666666,
+        "chunks": 2,
+        "words": 173.25,
+        "latency_ms": 570.9041611084508
+      }
+    }
+  }
+}

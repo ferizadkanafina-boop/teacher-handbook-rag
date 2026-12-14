@@ -1,6 +1,8 @@
 import os
+import json
 import streamlit as st
 from dotenv import load_dotenv
+from advanced_retrieval import AdvancedStore
 from rag import (EmbeddingClient, Store, LLMClient, answer_question,
                  ROOT, MODEL, load_chunks)
 
@@ -12,7 +14,7 @@ st.info("Demo dataset: Riverside Demo School. These are invented policies, not o
 
 @st.cache_resource
 def resources():
-    return Store(EmbeddingClient())
+    return AdvancedStore(EmbeddingClient())
 
 with st.sidebar:
     st.header("Connect your LLM")
@@ -46,8 +48,10 @@ with st.sidebar:
             st.error("Index setup failed: " + str(exc))
             st.caption("First use needs internet to download the embedding model. See README troubleshooting.")
 
-ask, dataset = st.tabs(["Ask the handbook", "Dataset & pipeline"])
+ask, dataset, evaluation = st.tabs(["Ask the handbook", "Dataset & pipeline", "Evaluation results"])
 with ask:
+    mode = st.radio("Retrieval mode", ["improved", "baseline"], horizontal=True)
+    st.caption("Improved: rerank 12 candidates and return one complete source. Best suited to single-topic questions. First use downloads a local reranker.")
     st.write("Try: What must I include in a 40-minute lesson plan?")
     st.write("Try: How should I report a safeguarding concern?")
     question = st.text_input("Your question", max_chars=1000)
@@ -58,7 +62,7 @@ with ask:
         try:
             with st.spinner("Embedding question and searching local vectors..."):
                 store = resources()
-                passages = store.search(question)
+                passages = store.search(question, mode=mode)
             st.session_state["passages"] = passages
             st.session_state["searched_question"] = question
             st.session_state.pop("answer", None)
@@ -82,10 +86,20 @@ with ask:
 with dataset:
     st.subheader("How it works")
     st.write("Documents → 120-word chunks (25-word overlap) → local 384-dimensional embeddings → persistent Qdrant.")
-    st.write("Question → same embedding model → top four cosine matches → excerpts + question → LLM → cited answer.")
+    st.write("Baseline: question → embedding → top four cosine matches → LLM. Improved: top 12 matches → local cross-encoder → one complete source → LLM.")
     chunks = load_chunks()
     st.metric("Source documents", len({p["id"] for p in chunks}))
     st.metric("Prepared chunks", len(chunks))
     st.dataframe([{k:p[k] for k in ("id", "title", "topic", "file", "provenance")}
                    for p in {p["id"]:p for p in chunks}.values()], hide_index=True)
     st.caption("No student data is included. Retrieved excerpts are sent to the configured LLM provider.")
+
+with evaluation:
+    st.subheader("Module 4: measured retrieval improvement")
+    st.caption("Retrieval-only, authored single-topic benchmark. This does not measure final answer accuracy.")
+    report = ROOT / "ADVANCED_RESULTS.md"
+    if report.exists():
+        st.markdown(report.read_text(encoding="utf-8"))
+    else:
+        st.info("Run evaluate_windows.bat to generate the comparison report.")
+    st.caption("Packaged results were measured during preparation. Rerun evaluation on your computer to replace them with your own results.")
